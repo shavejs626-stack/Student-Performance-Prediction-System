@@ -17,15 +17,15 @@ st.set_page_config(
 
 # Load saved models and dataset
 artifacts = joblib.load(
-    "student_performance_models/student_models.pkl"
+    "student_models.pkl"
 )
 
 data = pd.read_csv(
-    "student_performance_models/student_dataset.csv"
+    "student_dataset.csv"
 )
 
 results_df = pd.read_csv(
-    "student_performance_models/model_comparison.csv"
+    "model_comparison.csv"
 )
 
 linear_model = artifacts["linear_model"]
